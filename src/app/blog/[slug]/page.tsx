@@ -170,8 +170,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         "url": "https://manoranjan.com.np/logo.jpg",
       },
     },
-    "datePublished": post.id === "wedding-vehicle-rental-kathmandu" ? "2026-11-09" : post.id === "best-vehicles-for-trekking-transportation-in-nepal" ? "2026-10-18" : "2026-10-04",
-    "dateModified": "2026-11-09",
+    "datePublished": post.id === "best-vehicles-for-family-trips-in-nepal" ? "2026-11-28" : post.id === "wedding-vehicle-rental-kathmandu" ? "2026-11-09" : post.id === "best-vehicles-for-trekking-transportation-in-nepal" ? "2026-10-18" : "2026-10-04",
+    "dateModified": "2026-11-28",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": `https://manoranjan.com.np/blog/${post.id}`,
