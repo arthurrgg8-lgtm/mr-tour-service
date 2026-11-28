@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Link from "next/link"
 import services from "@/data/services.json"
 import business from "@/data/business.json"
 import ImageSlideshow from "@/components/ui/ImageSlideshow"
@@ -151,6 +152,16 @@ export default function VehiclesPage() {
             <p className="mt-3 text-slate-600 text-sm sm:text-base">
               Explore our range of cars, SUVs, jeeps, vans, and luxury buses available with professional drivers.
             </p>
+            <div className="mt-4 flex flex-wrap items-center justify-center gap-2 text-xs">
+              <span className="text-muted-foreground">Looking for specialized rental guides?</span>
+              <Link href="/blog/best-vehicles-for-family-trips-in-nepal" className="text-primary font-bold hover:underline">
+                Family Trips Guide →
+              </Link>
+              <span className="text-slate-300">•</span>
+              <Link href="/blog/wedding-vehicle-rental-kathmandu" className="text-primary font-bold hover:underline">
+                Wedding Vehicles Guide →
+              </Link>
+            </div>
           </div>
 
           <div className="grid grid-cols-1 gap-8 sm:gap-12">

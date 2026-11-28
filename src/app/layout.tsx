@@ -211,6 +211,14 @@ export default function RootLayout({
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
+            "name": "Family Trip Vehicle Rental in Nepal",
+            "url": "https://manoranjan.com.np/blog/best-vehicles-for-family-trips-in-nepal"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
             "name": "Wedding Vehicle Rental in Kathmandu",
             "url": "https://manoranjan.com.np/blog/wedding-vehicle-rental-kathmandu"
           }
